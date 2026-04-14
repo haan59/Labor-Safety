@@ -9,7 +9,7 @@ const functionItems = [
 const manageItems = [
     { key: 'manage-area', icon: 'gridicons:stats-up-alt', label: 'Quản lý khu vực', href: '#' },
     { key: 'manage-camera', icon: 'lucide:cctv', label: 'Quản lý Cameras', href: '#' },
-    { key: 'manage-task', icon: 'mingcute:task-2-line', label: 'Nhiệm vụ Cameras', href: '#' },
+    { key: 'manage-task', icon: 'mingcute:task-2-line', label: 'Nhiệm vụ Camera', href: '#' },
     { key: 'manage-object', icon: 'ix:user-profile', label: 'Đối tượng', href: '#' },
     { key: 'manage-setting', icon: 'uil:setting', label: 'Cấu hình khác', href: '#' },
 ];

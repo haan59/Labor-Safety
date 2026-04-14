@@ -19,29 +19,29 @@
     min-height: var(--chart-sm-height, 7.5rem);
     font-size: $font-size-base;
     font-weight: $font-regular;
+}
 
-    .mini-chart {
-        position: relative;
-        width: 5.375rem;
-        height: 5.375rem;
+.mini-chart {
+    position: relative;
+    width: 5.375rem;
+    height: 5.375rem;
 
-        canvas {
-            display: block;
-            width: 100% !important;
-            height: 100% !important;
-        }
+    canvas {
+        display: block;
+        width: 100% !important;
+        height: 100% !important;
+    }
 
-        .donut-text {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            font-size: $font-size-base;
-            font-weight: $font-regular;
-            line-height: 1.125rem;
-            color: rgba(0, 0, 0, 0.75);
-            pointer-events: none;
-            z-index: 2;
-        }
+    .donut-text {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: $font-size-base;
+        font-weight: $font-regular;
+        line-height: 1.125rem;
+        color: rgba(0, 0, 0, 0.75);
+        pointer-events: none;
+        z-index: 2;
     }
 }
