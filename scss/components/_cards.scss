@@ -512,6 +512,12 @@
             font-size: $font-size-base;
             font-weight: $font-bold;
             line-height: 1.25;
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+            text-overflow: ellipsis;
+            overflow: hidden;
+            white-space: normal;
 
             &.is-skeleton {
                 display: block;
