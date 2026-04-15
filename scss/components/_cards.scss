@@ -609,7 +609,6 @@
             justify-content: center;
             line-height: 1.05;
             min-width: 0;
-            margin-left: auto;
         }
 
         p {
@@ -622,6 +621,12 @@
 
         .warning-foot-left p {
             max-width: 5.625rem;
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+            line-clamp: 2;
+            overflow: hidden;
+            white-space: normal;
         }
 
         .warning-foot-right p {
